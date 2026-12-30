@@ -1,0 +1,19 @@
+# Godot
+*.import
+*.md5
+*.translation
+*.exp
+*.obj
+*.tempfile
+*.plist
+*.godot
+import/
+.export/
+
+# Local tools and builds
+.tools/
+builds/
+
+# OS files
+.DS_Store
+Thumbs.db
