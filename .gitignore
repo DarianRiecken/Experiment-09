@@ -6,8 +6,7 @@
 *.obj
 *.tempfile
 *.plist
-*.godot
-import/
+.godot/
 .export/
 
 # Local tools and builds
